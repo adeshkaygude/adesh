@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table example</title>
+    <style>
+      table,
+      th,
+      td {
+        border: 1px solid;
+        border-collapse: collapse;
+        padding: 5px 10px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>table example</h2>
+    <table>
+      <thead>
+        <tr>
+          <th colspan="4">Header</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td colspan="2">first</td>
+          <td colspan="2">second</td>
+        </tr>
+
+        <tr>
+          <td>one</td>
+          <td rowspan="2">two</td>
+          <td rowspan="2">thre</td>
+          <td>four</td>
+        </tr>
+        <tr>
+          <td>one</td>
+          <td>four</td>
+        </tr>
+        <tr>
+          <td colspan="2">first</td>
+          <td colspan="2">second</td>
+        </tr>
+        <tr>
+          <td colspan="4">footer</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

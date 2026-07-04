@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table</title>
+    <style>
+      table,
+      th,
+      td {
+        border: 1px solid;
+        border-collapse: collapse;
+        padding: 5px 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>simple table</h1>
+    <table>
+      <caption>
+        Customer list
+      </caption>
+      <thead>
+        <tr>
+          <th>sr.no</th>
+          <th>name</th>
+          <th colspan="2">mobile no</th>
+
+          <th>city</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>adesh</td>
+          <td>7248915907</td>
+          <td>1234567890</td>
+          <td rowspan="3">pune</td>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>adesh</td>
+          <td>7248915907</td>
+          <td>1234567890</td>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>adesh</td>
+          <td>7248915907</td>
+          <td>1234567890</td>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>adesh</td>
+          <td>7248915907</td>
+          <td>1234567890</td>
+          <td>pune</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
